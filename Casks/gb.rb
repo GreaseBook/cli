@@ -1,9 +1,9 @@
 cask "gb" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.2.11"
-  sha256 arm:   "1956f7adc32c9bc697d6cbb2df41468fe0c98cb38a00d8f0d2f32b04490c9c5a",
-         intel: "b7c0ec0a0e300d09ef74ce2879cf6a50da0b50d078f047e0de70e03fc2cf955b"
+  version "0.2.12"
+  sha256 arm:   "a101c72e4293c1d5c498a2240223137962eba9650b330ee35a1678d46b361d8a",
+         intel: "186363584a19a90809eb98894d57d27b9d234394d3a24e6a81b638db6edfb61b"
 
   url "https://github.com/GreaseBook/cli/releases/download/v#{version}/gb_#{version}_darwin_#{arch}.tar.gz"
   name "GreaseBook CLI"
